@@ -112,3 +112,11 @@ Contributions are welcome! If you have any improvements, suggestions, or bug fix
 ## Contact
 
 If you have any questions or need further assistance, feel free to reach out via [email](mailto:aianytime07@gmail.com).
+
+---
+
+## About AI Anytime
+
+This project is by [AI Anytime](https://aianytime.net). Tutorials are on [YouTube](https://www.youtube.com/@AIAnytime).
+
+Related reading: [Is RAG still relevant?](https://aianytime.net/blog/rag-is-not-dead)
